@@ -96,6 +96,8 @@ I enjoy transforming ideas into real-world solutions by combining artificial int
 - TensorFlow
 - PyTorch
 - LangChain
+- LangGraph
+- LangSmith
 
 
 ---

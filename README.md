@@ -1,8 +1,7 @@
 
+<div align="center">
 
-\<div align="center">
-
-\<img src="[https://github.com/zubairkhan-ai.png](https://github.com/zubairkhan-ai.png)" width="150" style="border-radius:50%;">
+<img src="https://github.com/zubairkhan-ai.png" width="150" style="border-radius:50%;">
 
 # 👋 Hi, I'm Zubair Khan
 
@@ -10,11 +9,11 @@
 
 Building intelligent applications using Machine Learning, Deep Learning, Generative AI, Large Language Models, and Retrieval-Augmented Generation.
 
-\<p>
-\<img src="[https://komarev.com/ghpvc/?username=zubairkhan-ai&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=zubairkhan-ai\&label=Profile%20Views\&color=0e75b6\&style=flat)"/>
-\</p>
+<p>
+<img src="https://komarev.com/ghpvc/?username=zubairkhan-ai&label=Profile%20Views&color=0e75b6&style=flat"/>
+</p>
 
-\</div>
+</div>
 
 ---
 
@@ -41,12 +40,15 @@ I enjoy transforming ideas into real-world solutions by combining artificial int
 
 ## Programming Languages
 
-\<p> \<img src="[https://skillicons.dev/icons?i=python,cpp,js](https://skillicons.dev/icons?i=python,cpp,js)"/> \</p>
+<p>
+<img src="https://skillicons.dev/icons?i=python,cpp,js"/>
+</p>
 
 - Python
 - C++
 - JavaScript
 - SQL
+
 
 ---
 
@@ -61,6 +63,7 @@ I enjoy transforming ideas into real-world solutions by combining artificial int
 - Retrieval-Augmented Generation (RAG)
 - AI Agents
 
+
 ---
 
 # 📊 Machine Learning & Data Science
@@ -74,13 +77,15 @@ I enjoy transforming ideas into real-world solutions by combining artificial int
 - Regression
 - Data Visualization
 
+
 ---
 
 # 🛠️ Libraries & Frameworks
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=tensorflow,pytorch,react,nodejs,flask,mysql,git,github,vscode](https://skillicons.dev/icons?i=tensorflow,pytorch,react,nodejs,flask,mysql,git,github,vscode)"/>
-\</p>
+<p>
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,react,nodejs,flask,mysql,git,github,vscode"/>
+</p>
+
 
 ### AI & Data Libraries
 
@@ -91,12 +96,12 @@ I enjoy transforming ideas into real-world solutions by combining artificial int
 - TensorFlow
 - PyTorch
 - LangChain
-- LangGraph
-- LangSmith
+
 
 ---
 
 # 🚀 Featured AI Projects
+
 
 ## 🧠 GitHub AI Repository Analyzer
 
@@ -112,6 +117,7 @@ An end-to-end AI application that analyzes GitHub repositories and predicts repo
 - Interactive analytics dashboard
 - Feature importance visualization
 
+
 ### Machine Learning Pipeline
 
 - Data preprocessing
@@ -121,17 +127,21 @@ An end-to-end AI application that analyzes GitHub repositories and predicts repo
 - Logistic Regression classification
 - Probability-based prediction
 
+
 ### Technologies
 
 Python • Streamlit • Scikit-learn • Pandas • NumPy • Plotly • GitHub API
 
+
 🌐 Live Demo:
 
-[https://app-ai-repository-analyzer-dkh7qdqcc7vqvbma58wr5s.streamlit.app/](https://app-ai-repository-analyzer-dkh7qdqcc7vqvbma58wr5s.streamlit.app/)
+https://app-ai-repository-analyzer-dkh7qdqcc7vqvbma58wr5s.streamlit.app/
+
 
 🔗 Repository:
 
-[https://github.com/zubairkhan-ai/github-ai-repository-analyzer](https://github.com/zubairkhan-ai/github-ai-repository-analyzer)
+https://github.com/zubairkhan-ai/github-ai-repository-analyzer
+
 
 ---
 
@@ -139,9 +149,11 @@ Python • Streamlit • Scikit-learn • Pandas • NumPy • Plotly • GitHub
 
 ## Intelligent Algorithm Prediction System using Machine Learning & NLP
 
+
 AlgoOracle predicts suitable algorithms for programming problems using Machine Learning and Natural Language Processing.
 
 The system helps developers understand not only **which algorithm to choose**, but also **why it is suitable**.
+
 
 ### Features
 
@@ -151,27 +163,34 @@ The system helps developers understand not only **which algorithm to choose**, b
 - Explainable AI visualization
 - Confidence-based predictions
 
+
 ### Model
 
 Decision Tree Classifier
+
 
 ### Technologies
 
 Python • Streamlit • Scikit-learn • NLP • Plotly
 
+
 🌐 Live Demo:
 
-[https://zubair-khan0723-algooracle-ai-app-6wkix0.streamlit.app/](https://zubair-khan0723-algooracle-ai-app-6wkix0.streamlit.app/)
+https://zubair-khan0723-algooracle-ai-app-6wkix0.streamlit.app/
+
 
 🔗 Repository:
 
-[https://github.com/zubairkhan-ai/AlgoOracle-AI](https://github.com/zubairkhan-ai/AlgoOracle-AI)
+https://github.com/zubairkhan-ai/AlgoOracle-AI
+
 
 ---
 
 # 🎥 YouTube Video RAG Question Answering System
 
+
 A Retrieval-Augmented Generation application that allows users to ask questions about YouTube videos and receive context-aware AI-generated answers.
+
 
 ### Features
 
@@ -181,15 +200,19 @@ A Retrieval-Augmented Generation application that allows users to ask questions 
 - Vector-based retrieval
 - AI-powered question answering
 
+
 ### Technologies
 
-Python • LangChain • LangGraph • LangSmith • LLMs • Embeddings • Vector Database • RAG
+Python • LangChain • LLMs • Embeddings • Vector Database • RAG
+
 
 ---
 
 # 🌐 Web Development
 
+
 Building full-stack applications using modern technologies.
+
 
 ### Technologies
 
@@ -198,6 +221,7 @@ Building full-stack applications using modern technologies.
 - JavaScript
 - REST APIs
 - SQL Databases
+
 
 ---
 
@@ -208,21 +232,24 @@ Building full-stack applications using modern technologies.
 - Using Databases with Python
 - Capstone: Retrieving, Processing, and Visualizing Data with Python
 
+
 ---
 
 # 📊 GitHub Analytics
 
-\<div align="center">
 
-\<img src="[https://github-readme-stats.vercel.app/api?username=zubairkhan-ai&show_icons=true&theme=tokyonight](https://github-readme-stats.vercel.app/api?username=zubairkhan-ai\&show_icons=true\&theme=tokyonight)"/>
+<div align="center">
 
-\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=zubairkhan-ai&layout=compact&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=zubairkhan-ai\&layout=compact\&theme=tokyonight)"/>
+<img src="https://github-readme-stats.vercel.app/api?username=zubairkhan-ai&show_icons=true&theme=tokyonight"/>
 
-\<br>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zubairkhan-ai&layout=compact&theme=tokyonight"/>
 
-\<img src="[https://github-readme-streak-stats.herokuapp.com/?user=zubairkhan-ai&theme=tokyonight](https://github-readme-streak-stats.herokuapp.com/?user=zubairkhan-ai\&theme=tokyonight)"/>
+<br>
 
-\</div>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=zubairkhan-ai&theme=tokyonight"/>
+
+</div>
+
 
 ---
 
@@ -234,28 +261,33 @@ Building full-stack applications using modern technologies.
 - Explore advanced LLM applications
 - Contribute to open-source AI projects
 
+
 ---
 
 # 🤝 Connect With Me
 
+
 **GitHub**
 
-[https://github.com/zubairkhan-ai](https://github.com/zubairkhan-ai)
+https://github.com/zubairkhan-ai
+
 
 **LinkedIn**
 
-[https://www.linkedin.com/in/zubair-khan-198a4a331/](https://www.linkedin.com/in/zubair-khan-198a4a331/)
+https://www.linkedin.com/in/zubair-khan-198a4a331/
+
 
 **Email**
 
-[zubair.0723khan@gmail.com](mailto\:zubair.0723khan@gmail.com)
+zubair.0723khan@gmail.com
+
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ⭐ Thanks for visiting my profile!
 
 ### Building intelligent solutions with Artificial Intelligence 🚀
 
-\</div>
+</div>
